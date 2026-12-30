@@ -4,6 +4,12 @@ In this lab, I configured a Jira Service Management environment to simulate an e
 
 ## Environments and Technologies Used
 
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original-wordmark.svg" width="50" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" width="50" />
+</p>
+
 - Jira Service Management (Cloud)
 - IT Service Management (ITSM)
 - Jira Customer Portal
